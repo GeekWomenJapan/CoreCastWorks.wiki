@@ -1,1 +1,1 @@
-Welcome to the CoreCastWorks wiki!
+[[決まったこと]]
